@@ -7,13 +7,14 @@ import org.openqa.selenium.chrome.ChromeDriver;
 public class AA {
 
 	public static void main(String[] args) {
-		WebDriver driver=new ChromeDriver();
-		driver.manage().window().maximize();
-		driver.get("https://www.facebook.com/");
+		int a=10;
+		int b=20;
 		
-		driver.findElement(By.xpath("//input[@name='email']")).sendKeys("Amar@gmail.com");
-		driver.findElement(By.xpath("//input[@name='pass']")).sendKeys("Amar@123");
-		driver.findElement(By.xpath("//button")).click();
+		a=a+b;//30
+		b=a-b;//10
+		a=a-b; //20
+		System.out.println(a);
+		System.out.println(b);
 
 		
 		

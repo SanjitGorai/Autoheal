@@ -1,0 +1,101 @@
+{
+  "testRunId" : "AutoHeal_2025-12-31_09-49-15",
+  "startTime" : "2025-12-31T09:49:15.107114600",
+  "endTime" : "2025-12-31T09:50:18.234187100",
+  "totalSelectors" : 4,
+  "statistics" : {
+    "successful" : 4,
+    "failed" : 0,
+    "originalSelector" : 1,
+    "domHealed" : 3,
+    "visualHealed" : 0,
+    "cached" : 0,
+    "successRate" : 100.0
+  },
+  "aiImplementation" : {
+    "configuration" : {
+      "provider" : "GOOGLE_GEMINI",
+      "model" : "gemini-2.0-flash",
+      "apiEndpoint" : "https://generativelanguage.googleapis.com/v1/models",
+      "maxTokensDOM" : 500,
+      "maxTokensVisual" : 1000,
+      "temperatureDOM" : 0.1,
+      "temperatureVisual" : 0.0,
+      "maxRetries" : 3
+    },
+    "usage" : {
+      "domAnalysisRequests" : 3,
+      "visualAnalysisRequests" : 0,
+      "totalTokens" : 4500,
+      "domTokens" : 4500,
+      "visualTokens" : 0,
+      "estimatedCostUSD" : 0.0017
+    }
+  },
+  "selectorReports" : [ {
+    "originalSelector" : "//inpu[@id='emai']",
+    "actualSelector" : "#email",
+    "description" : "Enter your mail",
+    "strategy" : "DOM_ANALYSIS",
+    "executionTimeMs" : 22387,
+    "success" : true,
+    "elementDetails" : "input#email.form_input",
+    "tokensUsed" : 1500,
+    "reasoning" : "Cost-optimized SEQUENTIAL strategy: The input element has the id 'email', which is the most specific and reliable selector. The placeholder text also matches the target text.",
+    "timestamp" : "2025-12-31T09:49:38.258157600",
+    "aiImplementation" : {
+      "provider" : "GOOGLE_GEMINI",
+      "model" : "gemini-2.0-flash",
+      "promptType" : "DOM Analysis",
+      "temperature" : 0.1,
+      "maxTokens" : 500
+    }
+  }, {
+    "originalSelector" : "//[@id='pass']",
+    "actualSelector" : "#password",
+    "description" : "Enter your Password",
+    "strategy" : "DOM_ANALYSIS",
+    "executionTimeMs" : 1613,
+    "success" : true,
+    "elementDetails" : "input#password.form_input",
+    "tokensUsed" : 1500,
+    "reasoning" : "Cost-optimized SEQUENTIAL strategy: The input element with id 'password' has the placeholder text 'Enter your password'. This is the most direct and reliable selector.",
+    "timestamp" : "2025-12-31T09:49:39.956712600",
+    "aiImplementation" : {
+      "provider" : "GOOGLE_GEMINI",
+      "model" : "gemini-2.0-flash",
+      "promptType" : "DOM Analysis",
+      "temperature" : 0.1,
+      "maxTokens" : 500
+    }
+  }, {
+    "originalSelector" : "//inp[@id='sign-in-btn']",
+    "actualSelector" : "#sign-in-btn",
+    "description" : "Sign in",
+    "strategy" : "DOM_ANALYSIS",
+    "executionTimeMs" : 21437,
+    "success" : true,
+    "elementDetails" : "button#sign-in-btn.btn-primary",
+    "tokensUsed" : 1500,
+    "reasoning" : "Cost-optimized SEQUENTIAL strategy: The element with the text 'SIGN IN' is a button with the id 'sign-in-btn'. ID selectors are the most specific and reliable.",
+    "timestamp" : "2025-12-31T09:50:01.450756200",
+    "aiImplementation" : {
+      "provider" : "GOOGLE_GEMINI",
+      "model" : "gemini-2.0-flash",
+      "promptType" : "DOM Analysis",
+      "temperature" : 0.1,
+      "maxTokens" : 500
+    }
+  }, {
+    "originalSelector" : "//span[@class='navigation-text']",
+    "actualSelector" : "//span[@class='navigation-text']",
+    "description" : "Customer Statements",
+    "strategy" : "ORIGINAL_SELECTOR",
+    "executionTimeMs" : 1241,
+    "success" : true,
+    "elementDetails" : "span#.navigation-text",
+    "tokensUsed" : 0,
+    "reasoning" : "Original selector worked",
+    "timestamp" : "2025-12-31T09:50:12.758446300"
+  } ]
+}

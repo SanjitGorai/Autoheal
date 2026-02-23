@@ -1,0 +1,81 @@
+===============================================
+         AutoHeal Test Report
+===============================================
+Test Run ID: AutoHeal_2025-12-31_09-49-15
+Start Time: 2025-12-31T09:49:15.107114600
+End Time: 2025-12-31T09:50:18.237548500
+Total Selectors Tested: 4
+===============================================
+
+SUMMARY STATISTICS:
+- Successful: 4 (100.0%)
+- Failed: 0
+- Original Selectors (no healing): 1
+- DOM Healed: 3
+- Visual Healed: 0
+- Cached Results: 0
+- Token Usage - Total: 4500 | DOM: 4500 | Visual: 0
+
+AI IMPLEMENTATION DETAILS:
+===============================================
+Configuration:
+- Provider: GOOGLE_GEMINI
+- Model: gemini-2.0-flash
+- API Endpoint: https://generativelanguage.googleapis.com/v1/models
+- Max Tokens: 500 (DOM), 1000 (Visual)
+- Temperature: 0.1 (DOM), 0.0 (Visual)
+- Max Retries: 3
+
+AI Usage Statistics:
+- DOM Analysis Requests: 3
+- Visual Analysis Requests: 0
+- Total Tokens: 4500
+- DOM Tokens: 4500
+- Visual Tokens: 0
+- Estimated Cost: $0.0017
+
+DETAILED SELECTOR REPORT:
+===============================================
+1. //inpu[@id='emai']
+   Strategy: [DOM] DOM Analysis (AI)
+   Time: 22387ms
+   Status: SUCCESS
+   Tokens: 1500
+   Actual Selector: #email
+   Element: input#email.form_input
+   Reasoning: Cost-optimized SEQUENTIAL strategy: The input element has the id 'email', which is the most specific and reliable selector. The placeholder text also matches the target text.
+   Description: Enter your mail
+   Timestamp: 09:49:38
+-----------------------------------------------
+2. //[@id='pass']
+   Strategy: [DOM] DOM Analysis (AI)
+   Time: 1613ms
+   Status: SUCCESS
+   Tokens: 1500
+   Actual Selector: #password
+   Element: input#password.form_input
+   Reasoning: Cost-optimized SEQUENTIAL strategy: The input element with id 'password' has the placeholder text 'Enter your password'. This is the most direct and reliable selector.
+   Description: Enter your Password
+   Timestamp: 09:49:39
+-----------------------------------------------
+3. //inp[@id='sign-in-btn']
+   Strategy: [DOM] DOM Analysis (AI)
+   Time: 21437ms
+   Status: SUCCESS
+   Tokens: 1500
+   Actual Selector: #sign-in-btn
+   Element: button#sign-in-btn.btn-primary
+   Reasoning: Cost-optimized SEQUENTIAL strategy: The element with the text 'SIGN IN' is a button with the id 'sign-in-btn'. ID selectors are the most specific and reliable.
+   Description: Sign in
+   Timestamp: 09:50:01
+-----------------------------------------------
+4. //span[@class='navigation-text']
+   Strategy: [ORIG] Original Selector
+   Time: 1241ms
+   Status: SUCCESS
+   Actual Selector: //span[@class='navigation-text']
+   Element: span#.navigation-text
+   Reasoning: Original selector worked
+   Description: Customer Statements
+   Timestamp: 09:50:12
+-----------------------------------------------

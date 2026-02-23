@@ -1,29 +1,30 @@
 package spg;
 
 class A{
-	int a=10;
-	void show() {
+	static int a=10;
+	static void show() {
 		System.out.println(a);
 	}
 }
 
 class B extends A{
-	int b=20;
-	void show() {
+	static int b=20;
+	static void show() {
 		System.out.println(b);
 	}
 }
 
 class C extends A{
-	int c=30;
-	void show() {
-		System.out.println(c);
+	static int a=30;
+	static void show() {
+		System.out.println(a);
 	}
 }
 public class Driver {
 	public static void main(String[] args) {
-		A obj=new B();
+		C obj=new C();
 		obj.show();
+		//System.out.println(obj.a);
 		
 		
 		

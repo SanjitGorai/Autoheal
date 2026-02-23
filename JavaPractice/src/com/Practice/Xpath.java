@@ -4,6 +4,7 @@ import java.time.Duration;
 import java.util.HashSet;
 import java.util.List;
 
+import org.jspecify.annotations.Nullable;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -19,26 +20,16 @@ public class Xpath {
 		WebDriver driver=new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		driver.get("file:///C:/Users/Sanjit/Desktop/food.html");
-		
-		HashSet<String>hs=new HashSet<String>();
-		WebElement mtrListbox = driver.findElement(By.xpath("//select[@id='mtr']"));	
-		Select s=new Select(mtrListbox);
-		
-		  List<WebElement> allOption = s.getOptions();
-		  int count = allOption.size();
-		  
-		  for(int i=0;i<count;i++) {
-			  Thread.sleep(1000);
-			 
-			String text = allOption.get(i).getText();
-			System.out.println(hs.add(text));
-			if(hs.add(text)) {
-				
-				System.out.println(text);
-			}
-			 
-		  }
+		driver.get("https://www.flipkart.com/");
+	     
+		String originalTitle="Online Shopping India Mobile, Cameras, Lifestyle & more Online @ Flipkart.com";
+		String title = driver.getTitle();
+	//	System.out.println(title);
+		if(title.equals(originalTitle)) {
+			System.out.println("Test is pass");
+		}else {
+			System.out.println("Test is Fail");
+		}
 			
 			driver.close();	    
 			
